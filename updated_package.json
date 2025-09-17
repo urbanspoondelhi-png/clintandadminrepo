@@ -1,0 +1,28 @@
+{
+  "name": "gas-bill-websocket-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for Gas Bill Update app",
+  "main": "websocket_server.js",
+  "scripts": {
+    "start": "node websocket_server.js",
+    "dev": "nodemon websocket_server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "keywords": [
+    "websocket",
+    "gas-bill",
+    "real-time",
+    "flutter",
+    "sms"
+  ],
+  "author": "Gas Bill System",
+  "license": "MIT"
+}
